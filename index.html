@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="assets/img/portfolio.png" type="image/x-icon">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/media.css" />
+</head>
+
+<body>
+
+    <!-- ---------------------------------Header----------------------------------------------------- -->
+    <header>
+        <div class="header">
+            <div class="watch">
+
+                <div class="date">
+                    <span id="day"></span> ,
+                    <span id="date"></span> /
+                    <span id="month"></span> /
+                    <span id="year"></span>
+                </div>
+
+                <div class="time">
+                    <span class="hours">12</span>
+                    <div>:</div>
+                    <span class="minutes">00</span>
+                    <div>:</div>
+                    <span class="seconds">00</span>
+                    <span class="ampm">AM</span>
+                </div>
+
+            </div>
+
+            <div class="menu">
+                <ul>
+                    <a href="#home">
+                        <li>Home</li>
+                    </a>
+                    <a href="#about">
+                        <li>About</li>
+                    </a>
+                    <a href="#menu">
+                        <li>Services</li>
+                    </a>
+                    <a href="#FaQ">
+                        <li>FaQ</li>
+                    </a>
+                    <a href="#project">
+                        <li>Projects</li>
+                    </a>
+                    <a href="#contact">
+                        <li>Contact</li>
+                    </a>
+                </ul>
+            </div>
+            <div class="tools">
+                <i id="search" class="fa-solid fa-magnifying-glass"></i>
+                <button id="enquire" type="button">ENQUIRE NOW</button>
+                <i class="fa-solid fa-bars menubar"></i>
+            </div>
+        </div>
+        <div class="searchbar"><input id="searchbar" type="text" placeholder="Search here ..."><i id="reset"
+                type="button" class="fa-solid fa-xmark"></i><i class="fa-solid fa-magnifying-glass"></i></div>
+        <div class="cart">
+
+            <div class="menuslide">
+                <div class="menubarheading">
+                    <h2>Menu</h2><i id="removemenubar" type="button" class="fa-solid fa-xmark"></i>
+                </div>
+
+
+                <ul>
+                    <a href="#home">
+                        <li>Home</li>
+                    </a>
+                    <a href="#about">
+                        <li>About</li>
+                    </a>
+                    <a href="#menu">
+                        <li>Services</li>
+                    </a>
+                    <a href="#FaQ">
+                        <li>FaQ</li>
+                    </a>
+                    <a href="#contact">
+                        <li>Contact</li>
+                    </a>
+                    <a href="#project">
+                        <li>Projects</li>
+                    </a>
+                </ul>
+
+                <button id="enquire1" type="button">ENQUIRE NOW</button>
+
+            </div>
+
+        </div>
+
+    </header>
+    <!-- ------------------------------------------overlay and popup--------------------------------- -->
+
+    <section>
+        <div id="overlay" class="overlay">
+            <div class="popup">
+                <i id="remove" class="fa-solid fa-xmark"></i>
+                <div class="enquire">
+                    <h5>Enquire Now</h5>
+                    <form id="enquireform" action="">
+                        <input type="text" name="name" id="" placeholder="Your Name *">
+                        <div class="alert"></div>
+                        <input type="text" name="email" id="" placeholder="Your Email *">
+                        <div class="alert"></div>
+                        <input type="tel" name="mobilenumber" placeholder="Phone *">
+                        <div class="alert"></div>
+                        <textarea name="massage" id="" placeholder="Message *"></textarea>
+                        <div class="alert"></div>
+                        <button>SEND MESSAGE</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+    </section>
+    <!-- -------------------------------Banner-Section ---------------------------------------------- -->
+
+    <section>
+        <div class="Banner" id="home">
+            <h1>Full-Stack Developer Crafting Scalable & High-Performance Web Solutions</h1>
+            <p>I am a passionate Full-Stack Developer with experience in building responsive, scalable, and
+                user-friendly web applications. I work across the entire development stack—from designing clean
+                front-end interfaces to developing robust back-end systems. I enjoy solving real-world problems and
+                continuously improving my skills with modern technologies.</p>
+            <a href="#menu"><button>Get it Now</button></a>
+        </div>
+    </section>
+
+    <!-- //------------------------------About-Section----------------------------------------------// -->
+
+    <section class="about-sec">
+        <div class="about" id="about">
+            <h2>About Me</h2>
+            <div class="contant">
+                <div class="about-img">
+                    <img src="assets/img/about-img.jpg" alt="Aboutcofee-img" />
+                </div>
+                <div class="about-contant">
+                    <h3>what makes Me Special ?</h3>
+                    <p>Hi, I’m a Full-Stack Developer who loves creating complete web solutions.<strong> I specialize in
+                            both front-end and back-end development, focusing on clean code, performance, and great user
+                            experience.</strong> I’m always eager to learn new tools and build impactful digital
+                        products.</p>
+                    <button id="read-more">Read More</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- //-----------------------------------Service-Section-----------------------------------------// -->
+
+    <section>
+        <div class="menulist" id="menu">
+            <h2>Service-List</h2>
+            <ul>
+                <li>
+                    <div class="card">
+                        <div><img src="assets/img/html.jpg" alt="html-img" /></div>
+                        <h3>HTML</h3>
+                        <p>(I use semantic HTML to build well-structured, accessible, and SEO-friendly web pages that
+                            form a strong foundation for modern websites.)</p>
+                        <p>#Expert <span>#Normal</span></p>
+                        <div><button type="button" id="drip">Hire Now</button></div>
+                    </div>
+                </li>
+                <li>
+                    <div class="card">
+                        <div><img src="assets/img/css.jpg" alt="css-img" /></div>
+                        <h3>CSS</h3>
+                        <p>(I use CSS to create responsive, visually appealing layouts with clean structure and
+                            consistent design across all devices.)</p>
+                        <p>#Expert <span>#Normal</span></p>
+                        <div><button type="button" id="Cold">Hire Now</button></div>
+                    </div>
+                </li>
+                <li>
+                    <div class="card">
+                        <div><img src="assets/img/java.jpg" alt="java-img" /></div>
+                        <h3>Java</h3>
+                        <p>(I use Java to build secure, scalable, and high-performance backend applications. My focus is
+                            on clean architecture, efficient logic, and maintainable code.)</p>
+                        <p>#Expert <span>#Normal</span></p>
+                        <div><button type="button" id="Nitro">Hire Now</button></div>
+                    </div>
+                </li>
+                <li>
+                    <div class="card">
+                        <div><img src="assets/img/node.jpg" alt="node-img" /></div>
+                        <h3>Node</h3>
+                        <p>(I build scalable and efficient backend systems using Node.js, focusing on performance,
+                            security, and clean architecture. I develop RESTful APIs .)</p>
+                        <p>#Expert <span>#Normal</span></p>
+                        <div><button type="button" id="Iced">Hire Now</button></div>
+                    </div>
+                </li>
+                <li>
+                    <div class="card">
+                        <div><img src="assets/img/openai.jpg" alt="openai-img" /></div>
+                        <h3>Open Ai</h3>
+                        <p>(I actively explore and integrate AI capabilities using OpenAI to enhance user experiences,
+                            automate workflows, and improve application intelligence.)</p>
+                        <p>#Expert <span>#Normal</span></p>
+                        <div><button type="button" id="Turkish">Hire Now</button></div>
+                    </div>
+                </li>
+                <li>
+                    <div class="card">
+                        <div><img src="assets/img/json.jpg" alt="json-img" /></div>
+                        <h3>Json</h3>
+                        <p>(I use JSON to store, manage, and transfer data efficiently between the frontend and backend,
+                            enabling dynamic and scalable web applications.)</p>
+                        <p>#Expert <span>#Normal</span></p>
+                        <div><button type="button" id="Vietnamese">Hire Now</button></div>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- //-----------------------------------FaQ-section-------------------------------------// -->
+    <section class="FaQ" id="FaQ">
+        <h2>FaQ</h2>
+        <div class="sectionfaq">
+
+        </div>
+    </section>
+
+    <!-- //-----------------------------------------Projects------------------------------------// -->
+
+    <section>
+        <div id="project" class="projects">
+            <h2>My Projects</h2>
+            <ul>
+                <li type="button" id="myntra">Myntra Clone</li>
+                <li type="button" id="figma">Figma Design</li>
+                <li type="button" id="ecommerce">React Ecommerce Website</li>
+            </ul>
+            <div class="projectdetalis">
+                <div class="projectimg">
+                    <img src="assets/img/weather1.png" alt="weather-site-img" />
+                    <img src="assets/img/weather2.png" alt="weather-site-img" />
+                </div>
+                <div class="projectdetails">
+                    <h3>Description</h3>
+                    <p>A modern weather application that shows real-time weather details based on city search.</p>
+                    <div class="detalis">
+                        <div class="left">
+                            <h3>Key Features</h3>
+                            <ul>
+                                <li>1. Search weather by city</li>
+                                <li>2. Temperature, humidity, wind speed</li>
+                                <li>3. Dynamic UI (hot / cold / normal themes)</li>
+                                <li>4. Responsive design for mobile & desktop</li>
+                            </ul>
+                        </div>
+                        <div class="right">
+                            <h3>Tech Stack</h3>
+                            <ul>
+                                <li>1. HTML</li>
+                                <li>2. CSS</li>
+                                <li>3. JavaScript</li>
+                                <li>4. Weather API</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ----------------------------------------Contact------------------------------------------ -->
+
+    <section id="contact">
+        <h2>Contact Now</h2>
+        <div class="enquire">
+            <h5>Enquire Now</h5>
+            <form id="form" action="">
+                <input type="text" name="name" id="" placeholder="Your Name *">
+                <div class="alert"></div>
+                <input type="text" name="email" id="" placeholder="Your Email *">
+                <div class="alert"></div>
+                <input type="tel" name="mobilenumber" placeholder="Phone *">
+                <div class="alert"></div>
+                <textarea name="massage" id="" placeholder="Message *"></textarea>
+                <div class="alert"></div>
+                <button>SEND MESSAGE</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- ---------------------------------------Footer------------------------------------------ -->
+    <footer>
+        <div class="footer">
+            <p>Copyright 2025© <a href="#home"> @My Portfolio</a> all rights reserved.</p>
+        </div>
+    </footer>
+</body>
+<script src="assets/js/main.js"></script>
+
+</html>
